@@ -1,0 +1,16 @@
+{
+  "name": "wariguai/wariguai-php",
+  "description": "Bibliothèque officielle Wariguai pour PHP et Laravel : Payin (encaissements), Payout (retraits), liens de paiement, API SMS et webhooks signés.",
+  "version": "1.3.0",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": ">=7.4",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "files": ["src/Wariguai.php"]
+  },
+  "homepage": "https://developpeur.wariguai.com/docs#sdk"
+}
